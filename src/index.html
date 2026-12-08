@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0d16">
+  <meta name="description" content="2026 Wrapped — The Zouroboros Journey. A Wrapped-format story site that runs on a journey JSON; the bundled sample is the verified 2026 Zouroboros record.">
+  <title>2026 Wrapped — The Zouroboros Journey</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#stage">Skip to story</a>
+
+  <header class="chrome" id="chrome" hidden>
+    <ol class="progress" id="progress" aria-label="Story progress"></ol>
+    <button class="chrome-btn" id="btn-home" type="button" aria-label="Back to the loader">⟲</button>
+  </header>
+
+  <main id="stage" class="stage" aria-live="polite"></main>
+
+  <nav class="navbar" id="navbar" hidden aria-label="Story navigation">
+    <button class="nav-btn" id="btn-prev" type="button">← Back</button>
+    <span class="nav-hint" id="nav-hint" aria-hidden="true">tap right or press →</span>
+    <button class="nav-btn nav-btn-primary" id="btn-next" type="button">Next →</button>
+  </nav>
+
+  <div class="tap-zones" id="tap-zones" hidden aria-hidden="true">
+    <button class="tap tap-left" id="tap-left" type="button" tabindex="-1" aria-label="Previous"></button>
+    <button class="tap tap-right" id="tap-right" type="button" tabindex="-1" aria-label="Next"></button>
+  </div>
+
+  <pre id="selftest-result" hidden></pre>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
